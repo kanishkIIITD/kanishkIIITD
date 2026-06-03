@@ -3,7 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=kanishkiiitd&label=Profile%20views&color=0e75b6&style=flat" alt="kanishkiiitd" /> </p>
 
-- 👨‍💻 All of my projects are available at [https://kanishk-singh-portfolio.netlify.app/](https://kanishk-singh-portfolio.netlify.app/)
+- 👨‍💻 All of my projects are available at [https://kanishk-singh-portfolio49.netlify.app/](https://kanishk-singh-portfolio.netlify.app/)
 
 - 📫 How to reach me **kanishk18044@gmail.com**
 
